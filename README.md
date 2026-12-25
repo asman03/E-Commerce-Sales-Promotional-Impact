@@ -1,4 +1,4 @@
-# 📊 Sales Promo Analysis E-Commerce
+# 📊 E-Commerce Sales & Promotional Impact
 
 Analisis perilaku pelanggan, tren penjualan, dan efektivitas diskon berdasarkan dataset transaksi e-commerce (`ecommerce_customer_behavior_dataset_v2.csv`) yang mencakup **3.239 transaksi** dari **2.334 pelanggan** di 10 kota di Turki pada periode **1 Januari 2024 hingga 25 Maret 2024**.
 
