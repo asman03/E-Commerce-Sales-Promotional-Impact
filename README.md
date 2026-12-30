@@ -30,11 +30,11 @@ Pemberian diskon (`Discount_Amount`) sering dipakai untuk mendorong pembelian, t
 
 1. Data Cleaning & Validation: Konversi kolom Date ke format datetime, verifikasi ketiadaan missing values dan duplikasi, serta pemeriksaan outliers pada Unit_Price, dan Discount_Amount.
 
-**Streamlite Clode
+2. Exploratory Data Analysis (EDA): Analisis tren bulanan (termasuk fokus periode Januari–Maret 2024), perbandingan 8 kategori produk, 10 kota, 5 metode pembayaran, dan 3 jenis perangkat.
+
+3. Promotional Impact & Customer Behavior: Membandingkan transaksi berdiskon vs. tanpa diskon.
+
+4. Actionable Recommendations: Merumuskan saran penargetan promo dan efisiensi operasional berdasarkan temuan data.
+
+**Streamlite Clode**
 https://e-commerce-sales-promotional-impact-doclaybfvhyx2a3wy2a48d.streamlit.app/
-
-3. Exploratory Data Analysis (EDA): Analisis tren bulanan (termasuk fokus periode Januari–Maret 2024), perbandingan 8 kategori produk, 10 kota, 5 metode pembayaran, dan 3 jenis perangkat.
-
-4. Promotional Impact & Customer Behavior: Membandingkan transaksi berdiskon vs. tanpa diskon.
-
-5. Actionable Recommendations: Merumuskan saran penargetan promo dan efisiensi operasional berdasarkan temuan data.
